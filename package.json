@@ -20,6 +20,6 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.5.0"
+    "astro": "^7.5.2"
   }
 }
